@@ -58,7 +58,7 @@ Let's connect for further information.
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=devraveedgill1&show_icons=true&theme=radical)
+![GitHub Stats](https://raw.githubusercontent.com/devraveedgill1/devraveedgill1/main/assets/github-stats-card.svg)
 
 ### 🔗 Portfolio repos
 
