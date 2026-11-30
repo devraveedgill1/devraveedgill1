@@ -68,5 +68,7 @@ Let's connect for further information.
 | AWS Glue ETL | [aws-glue-etl-pipelines](https://github.com/devraveedgill1/aws-glue-etl-pipelines) |
 | CDC / streaming | [cdc-streaming-ingestion](https://github.com/devraveedgill1/cdc-streaming-ingestion) |
 | Kafka orders pipeline | [ecommerce-order-streaming](https://github.com/devraveedgill1/ecommerce-order-streaming) |
+| PySpark ETL | [pyspark-etl-transformations](https://github.com/devraveedgill1/pyspark-etl-transformations) |
+| Redshift warehouse | [redshift-reporting-warehouse](https://github.com/devraveedgill1/redshift-reporting-warehouse) |
 
 Please feel free to explore my repositories and reach out for collaborations. Let's build reliable data platforms together! 🚀
