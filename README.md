@@ -58,7 +58,7 @@ Let's connect for further information.
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://raw.githubusercontent.com/devraveedgill1/devraveedgill1/main/assets/github-stats-card.svg)
+<img src="./assets/github-stats-card.png" alt="Raveed Gill GitHub Stats" width="495"/>
 
 ### 🔗 Portfolio repos
 
